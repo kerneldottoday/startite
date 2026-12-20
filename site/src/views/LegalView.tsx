@@ -15,8 +15,8 @@ const links = (lang: Language): Readonly<Record<string, string>> => ({
   mail: `mailto:${CONTACT_EMAIL}`,
   cloudflare: "https://www.cloudflare.com",
   cnil: lang === "fr" ? "https://www.cnil.fr/fr" : "https://www.cnil.fr/en",
-  mit: `${REPO_URL}/blob/main/LICENSE-CODE`,
-  cc: `${REPO_URL}/blob/main/LICENSE`,
+  mit: `${REPO_URL}/blob/main/LICENSE`,
+  cc: `${REPO_URL}/blob/main/LICENSE-CONTENT`,
 });
 
 export function LegalView({ lang }: { readonly lang: Language }) {

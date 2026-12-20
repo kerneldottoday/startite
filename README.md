@@ -64,7 +64,7 @@ Got stuck somewhere? That's the most useful thing you can tell us: open an issue
 
 ## License
 
-Handbook, prompts and texts: [CC BY 4.0](LICENSE) (share and adapt, credit "Startite by Yankel"). Build scripts: [MIT](LICENSE-CODE). Photos: Unsplash License, credited at the end of the book.
+Code (site, engine, build scripts): [MIT](LICENSE). Handbook, prompts and texts: [CC BY 4.0](LICENSE-CONTENT) (share and adapt, credit "Startite by Yankel"). Photos: Unsplash License, credited at the end of the book.
 
 *Independent project, not made or endorsed by Anthropic. Claude and Claude Code are trademarks of Anthropic.*
 

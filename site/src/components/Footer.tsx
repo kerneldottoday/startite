@@ -39,7 +39,7 @@ const helpLinks = (t: Words, lang: Language): readonly FooterLink[] => [
 
 const legalLinks = (t: Words, lang: Language): readonly FooterLink[] => [
   { label: t.legal, href: pathOf(lang, "/legal") },
-  { label: t.license, href: `${REPO_URL}/blob/main/LICENSE-CODE` },
+  { label: t.license, href: `${REPO_URL}/blob/main/LICENSE` },
   { label: t.security, href: `${REPO_URL}/blob/main/SECURITY.md` },
   { label: "GitHub", href: REPO_URL },
 ];

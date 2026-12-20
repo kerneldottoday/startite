@@ -66,6 +66,6 @@ Vous avez bloqué quelque part ? C'est l'information la plus utile : ouvrez une 
 
 ## Licence
 
-Livre, prompts et textes : [CC BY 4.0](LICENSE) (partagez et adaptez en citant « Startite by Yankel »). Scripts de fabrication : [MIT](LICENSE-CODE). Photos : licence Unsplash, créditées à la fin du livre.
+Code (site, moteur, scripts de fabrication) : [MIT](LICENSE). Livre, prompts et textes : [CC BY 4.0](LICENSE-CONTENT) (partagez et adaptez en citant « Startite by Yankel »). Photos : licence Unsplash, créditées à la fin du livre.
 
 *Projet indépendant, ni conçu ni approuvé par Anthropic. Claude et Claude Code sont des marques d'Anthropic.*
