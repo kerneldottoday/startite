@@ -1,0 +1,12 @@
+{
+  "name": "startite",
+  "description": "Small extras for Claude Code beginners, by Startite",
+  "owner": { "name": "Yankel (Startite)" },
+  "plugins": [
+    {
+      "name": "startite-crystal",
+      "source": "./6-crystal",
+      "description": "The Startite crystal beside your prompt: type /crystal, click it, get a tip"
+    }
+  ]
+}

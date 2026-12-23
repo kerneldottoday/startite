@@ -36,6 +36,7 @@ You don't need an account to read or copy anything here. You'll only need one la
 | `3-missions/` | Your first three missions | Your first week (book: Part 2) |
 | `4-stacks/` | Which tools to add, depending on what you want to do | Later (book: Part 6) |
 | `5-skills/` | Four small skills for beginners: questions before building, diagrams instead of long texts, short lessons to learn a subject, and `/lvlup`, a short check that suggests what to add | When you start a project |
+| `6-crystal/` | A small crystal beside your prompt: type `/crystal`, click it, get a tip | Any time, just for fun |
 | `CHEATSHEET.md` | One page with everything that matters | Keep it open |
 | `handbook/` | The source of the book, to fix, translate or personalise it | Only if you're curious |
 

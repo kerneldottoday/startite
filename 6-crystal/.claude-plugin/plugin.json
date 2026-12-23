@@ -1,0 +1,10 @@
+{
+  "name": "startite-crystal",
+  "version": "0.1.0",
+  "description": "The Startite crystal beside your prompt: type /crystal, click it, get a tip",
+  "author": { "name": "Yankel (Startite)", "url": "https://startite.com" },
+  "homepage": "https://startite.com",
+  "repository": "https://github.com/kerneldottoday/startite",
+  "license": "MIT",
+  "types": "./types/index.d.ts"
+}
