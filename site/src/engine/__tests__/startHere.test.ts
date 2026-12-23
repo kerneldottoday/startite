@@ -39,10 +39,15 @@ describe("buildStartHere", () => {
     expect(kit.split(/\r?\n/)).toContain(STATUSLINE_COMMAND);
   });
 
-  it("reads the tokens as they are and shows the percentage next to them, never a size worked out from it", () => {
-    expect(STATUSLINE_COMMAND).toContain("context_window.total_input_tokens, read as it is, never worked out from a percentage");
-    expect(STATUSLINE_COMMAND).toContain("context_window.used_percentage with a % sign");
-    expect(STATUSLINE_COMMAND).not.toMatch(/120k\/1M|context window size/);
+  it("follows the person's own auto-compact window, with no window size written in", () => {
+    expect(STATUSLINE_COMMAND).toContain("context_window.used_percentage divided by 0.8");
+    expect(STATUSLINE_COMMAND).toContain("context_window.total_input_tokens divided by 200,000");
+    expect(STATUSLINE_COMMAND).not.toMatch(/"ctx"|340|400,?000|400k|context window size/);
     expect(STATUSLINE_COMMAND).toContain('"Δ"');
+  });
+
+  it("says what to type when the conversation is almost full: /compact the first time, a fresh start after that", () => {
+    expect(STATUSLINE_COMMAND).toContain('"Almost full: finish this step, type save, then /compact" if this conversation was never compacted');
+    expect(STATUSLINE_COMMAND).toContain('"Almost full again: type save, then /clear, then RESUME and your project name" if it was');
   });
 });

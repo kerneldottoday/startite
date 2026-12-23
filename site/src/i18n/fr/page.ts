@@ -78,7 +78,7 @@ export const FR_PAGE: PageText = {
         ],
         context: [
           "Le contexte : le bureau de Claude",
-          "Toute la conversation en cours est posée sur le bureau de Claude. Quand le bureau se remplit, les réponses deviennent plus lentes et moins précises. Ta barre d'état montre où il en est. Vers 100 % : save, tape /clear, puis RESUME. Bureau propre, même projet.",
+          "Toute la conversation en cours est posée sur le bureau de Claude. Quand le bureau se remplit, les réponses deviennent plus lentes et moins précises. Ta barre d'état montre où il en est. « save » vers 100 % : tape save, /clear, puis RESUME. Bureau propre, même projet. Si tu continues, « compact » se remplit aussi : à 100 %, Claude va bientôt résumer la conversation tout seul, et des détails se perdent. La barre te dit quoi taper.",
         ],
         limits: [
           "Crédits et limites",

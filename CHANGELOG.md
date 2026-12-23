@@ -5,9 +5,11 @@ All notable changes to the Claude Starter Kit. Dates are YYYY-MM-DD.
 ## [Unreleased]
 
 ### Changed
+- **Status bar, site and kit**: `compact 37%` replaces `ctx 120k 30%`. It shows how close Claude Code is to shortening the conversation by itself, and `×2` when it already did twice. 100% comes a little before that moment, whatever the size of your window: at 80% of it, since Claude Code acts about 33,000 tokens before the end. At 100%, a second line says what to type: `save` then `/compact` the first time, `save`, `/clear` and `RESUME` after that. A status bar already there is still never replaced. The card about Claude's desk (four languages), the cheat sheet and the handbook say the same.
 - **Site, a shorter list**: WordPress.com, HubSpot and Quizlet leave the catalog, which now holds 38 tools (38 at most). Claude builds your site itself, a customer list starts as a simple file, and `/teach` covers the studying. Links made with them still open. Canva and Zapier stay, but no profile ticks them for you any more: they need an account you may not have. The Builder is now offered Playwright, to test pages.
 
 ### Added
+- **Kit, the crystal in Claude Code**: `/crystal` puts the Startite crystal beside your prompt, and each click gives one of the 15 tips of the site. One line to install, nothing read, nothing sent. See `6-crystal/`.
 - **Site, "Already use the Claude app?"**: one line at the top of the page, and a new question in the FAQ, say what the terminal adds and what the app does as well. In four languages.
 - **The Startite Handbook**: the book is now one PDF for Mac, Windows and Linux, and it starts where the site ends. New pages: what Claude just built, your house rules, coming back tomorrow, how to ask, a first week day by day, `/lvlup`. Installing left the book, because the site does it with you. The site opens the PDF directly, offers it right under the prompt to paste, and keeps the link in the menu on phones.
 - **Site, small surprises**: the words `save`, `RESUME` and `/clear` answer when you type them on the page. The crystal falls asleep, stays up late and has opinions. Say you have used a terminal before, and a few seconds of pink characters fall over the page. There is an old code to find, too. Nothing is stored or sent, and nothing moves when animations are paused.

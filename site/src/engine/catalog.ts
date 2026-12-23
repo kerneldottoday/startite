@@ -27,11 +27,12 @@ export const CATEGORIES: readonly Category[] = [
 
 /**
  * The sentence typed after /statusline. One line for the site and the kit (2-status-bar/STATUS-BAR.md): a test keeps them equal.
- * Rewritten on 13/12/2026: since Claude Code 2.1.336, used_percentage counts against the auto-compact window (near 400k by default),
- * so the tokens are read as they are and the percentage is shown next to them. Script generated and run on Windows that day.
+ * Rewritten on 23/12/2026: "compact" replaces "ctx". used_percentage already counts against the person's own auto-compact window
+ * (Claude Code 2.1.336 and later), and Claude Code compacts by itself about 33k tokens before its end: near 367k of 400k, 967k of 1M
+ * (code.claude.com/docs/en/model-config). So 100% sits at 80% of that window: early enough on 200k, 400k and 1M, with no size written here.
  */
 export const STATUSLINE_REQUEST =
-  'Show one line, in this order, separated by " │ ": the model name and effort level; a folder emoji then the current folder name, then the git branch if any; "ctx" then the tokens now in the conversation (context_window.total_input_tokens, read as it is, never worked out from a percentage), like 120k, then context_window.used_percentage with a % sign, like 30%; "5h" then the 5-hour allowance left in % and the time until it resets, like 4h33; "7d" then the same for the 7-day allowance, like 6d19h, then my weekly pace "Δ" = the 7-day allowance used in % minus the share of those 7 days already gone in % (they end at its reset time), signed, like Δ-2%; finally "save" then the tokens now in the conversation divided by 200,000 as a percentage, capped at 100%, green under 50, yellow from 50, red at 100. Skip any piece whose data is missing. No network calls. Use only what is already installed on this computer (on Windows, PowerShell): do not install anything.';
+  'Show one line, in this order, separated by " │ ": the model name and effort level; a folder emoji then the current folder name, then the git branch if any; "compact" then context_window.used_percentage divided by 0.8, rounded down, capped at 100, with a % sign, like 61%, green under 60, yellow from 60, red at 100, then, only if this conversation was already compacted, "×" and how many times, like ×2 (the number of lines of the file at transcript_path that contain exactly "subtype":"compact_boundary"; the file can be big and open in Claude Code, so read it line by line, without locking it); "5h" then the 5-hour allowance left in % and the time until it resets, like 4h33; "7d" then the same for the 7-day allowance, like 6d19h, then my weekly pace "Δ" = the 7-day allowance used in % minus the share of those 7 days already gone in % (they end at its reset time), signed, like Δ-2%; finally "save" then context_window.total_input_tokens divided by 200,000 as a percentage, capped at 100%, green under 50, yellow from 50, red at 100. Only when "compact" is at 100%, add a second line, in red: "Almost full: finish this step, type save, then /compact" if this conversation was never compacted, or "Almost full again: type save, then /clear, then RESUME and your project name" if it was. Skip any piece whose data is missing. No network calls. Use only what is already installed on this computer (on Windows, PowerShell): do not install anything.';
 
 /** The fallback line, kept at the bottom of START-HERE.txt: Claude sets the bar up itself, this is for the day it is gone. */
 export const STATUSLINE_COMMAND = `/statusline ${STATUSLINE_REQUEST}`;
@@ -143,12 +144,12 @@ const BASE_ITEMS: readonly CatalogItem[] = [
         by: "you",
         where: "claude",
         action:
-          'Look at the line just under the box where you type: it should now show the model, your folder, "ctx", "5h", "7d" and "save". If nothing is there yet, send any short message like "ok" and look again.',
+          'Look at the line just under the box where you type: it should now show the model, your folder, "compact", "5h", "7d" and "save". If nothing is there yet, send any short message like "ok" and look again.',
       },
     ],
     summary: "Sets up your status bar itself: you only say yes when a box asks",
     forClaude:
-      'My status bar shows "save" in %: when it is near 100%, remind me to save, /clear and RESUME. If the bar is gone, the line that rebuilds it is at the bottom of START-HERE.txt.',
+      'My status bar shows "save" and "compact" in %. "save" near 100%: remind me to save, /clear and RESUME. "compact" at 100%: you are about to shorten our conversation by yourself, so help me finish the step and save first. If the bar is gone, the line that rebuilds it is at the bottom of START-HERE.txt.',
     locked: true,
     outside: "a small script and one setting in Claude Code's own folder, used by all my sessions",
     note: STATUSLINE_NOTE,

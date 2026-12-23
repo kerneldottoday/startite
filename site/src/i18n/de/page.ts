@@ -78,7 +78,7 @@ export const DE_PAGE: PageText = {
         ],
         context: [
           "Der Kontext: Claudes Schreibtisch",
-          "Die ganze aktuelle Unterhaltung liegt auf Claudes Schreibtisch. Wird er voll, werden die Antworten langsamer und ungenauer. Deine Statusleiste zeigt, wie voll er ist. Kurz vor 100 %: save, dann /clear tippen, dann RESUME. Leerer Schreibtisch, gleiches Projekt.",
+          "Die ganze aktuelle Unterhaltung liegt auf Claudes Schreibtisch. Wird er voll, werden die Antworten langsamer und ungenauer. Deine Statusleiste zeigt, wie voll er ist. „save“ kurz vor 100 %: save tippen, /clear, dann RESUME. Leerer Schreibtisch, gleiches Projekt. Machst du weiter, füllt sich auch „compact“: Bei 100 % fasst Claude die Unterhaltung bald von selbst zusammen, und Details gehen verloren. Die Leiste sagt dir, was du tippen sollst.",
         ],
         limits: [
           "Guthaben und Grenzen",

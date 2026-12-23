@@ -322,7 +322,7 @@
 <span class="o">  ║</span>     <span class="g">┌──────────────────────────────────────┐</span>     <span class="o">║</span>
 <span class="o">  ║</span>     <span class="g">│</span>  <span class="w">(O)</span>  <span class="p">▓▓▓▓▓▓▓▓</span><span class="g">░░░░░░░░░░░░░░░░</span>  <span class="w">(O)</span>  <span class="g">│</span>     <span class="o">║</span>
 <span class="o">  ║</span>     <span class="g">└──────────────────────────────────────┘</span>     <span class="o">║</span>
-<span class="o">  ║</span>  <span class="p">ctx 120k / 1M</span>  <span class="g">recorded so far</span>          <span class="y">▶ PLAY</span>  <span class="o">║</span>
+<span class="o">  ║</span>  <span class="p">120k tokens</span>  <span class="g">recorded so far</span>            <span class="y">▶ PLAY</span>  <span class="o">║</span>
 <span class="o">  ╚═════╲______________________________________╱═════╝</span></pre>
   <div class="fig">Fig. 4-2 — The context, as a tape. The pink part is what Claude replays every time it answers.</div>
   <p>Notice the third line. Each time Claude answers, it re-reads the entire tape. A long conversation therefore costs more and more with every message, and gets a little foggier too. Long tapes are not free.</p>
@@ -368,18 +368,19 @@
 <section class="page">
   <h1>The Status Bar</h1>
   <p>Pilots don't guess their fuel level. Neither should you. A <strong>status bar</strong> is one line at the bottom of Claude Code that shows how full the tape is and how much allowance you have left. It costs nothing, and your setup already turned it on:</p>
-  <pre class="ascii"><span class="w">Opus 5.5 medium</span><span class="g"> │ </span><span class="b">ctx 120k 30%</span><span class="g"> │ </span><span class="y">5h 99% 4h33</span><span class="g"> │ </span><span class="o">7d 100% 6d19h Δ-2%</span><span class="g"> │ </span><span class="p">save 60%</span>
-<span class="g">└──────┬──────┘   └────┬─────┘   └────┬────┘   └────────┬───────┘   └───┬──┘</span>
-<span class="g">   the brain       the tape       5h refill         your week     time to save?</span></pre>
+  <pre class="ascii"><span class="w">Opus 5.5 medium</span><span class="g"> │ </span><span class="b">compact 37%</span><span class="g"> │ </span><span class="y">5h 99% 4h33</span><span class="g"> │ </span><span class="o">7d 100% 6d19h Δ-2%</span><span class="g"> │ </span><span class="p">save 60%</span>
+<span class="g">└──────┬──────┘   └────┬────┘   └────┬────┘   └────────┬───────┘   └───┬──┘</span>
+<span class="g">   the brain       the tape      5h refill         your week     time to save?</span></pre>
   <table>
     <tr><td><code>Opus 5.5 medium</code></td><td>The model (yours may have another name), and how hard it's thinking (effort)</td></tr>
     <tr><td><code>📁 Claude main</code></td><td>Your folder (and the git branch, if any)</td></tr>
-    <tr><td><code>ctx 120k 30%</code></td><td>The tape: 120,000 tokens, 30% of the way to the point where Claude Code shortens it by itself</td></tr>
+    <tr><td><code>compact 37%</code></td><td>How close Claude Code is to shortening the tape by itself. <code>×2</code> after it: already done twice</td></tr>
     <tr><td><code>5h 99% 4h33</code></td><td>5-hour allowance: 99% left, refills in 4h33</td></tr>
     <tr><td><code>7d 100% 6d19h</code></td><td>Weekly allowance: 100% left, resets in 6 days 19 h</td></tr>
     <tr><td><code>Δ-2%</code></td><td>Your pace. Negative = spending slower than the week passes. Good.</td></tr>
     <tr><td><code>save 60%</code></td><td>How close you are to "time to save". Green: carry on. Yellow: soon. Red, 100%: now.</td></tr>
   </table>
+  <p><strong>"save" fills up first.</strong> If you keep going, "compact" reaches 100% too, and a second line tells you what to type: <code>save</code> then <code>/compact</code> the first time, <code>save</code>, <code>/clear</code> and <code>RESUME</code> after that. A summary of a summary gets blurry; your notes don't.</p>
   <p><strong>It disappeared?</strong> The line that rebuilds it is at the bottom of <code>START-HERE.txt</code>, in your Claude folder. Copy all of it, paste it in Claude, press Enter. Claude may ask before it touches a settings file: say yes.</p>
 
 </section>

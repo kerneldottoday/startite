@@ -52,3 +52,4 @@ Open the terminal, then:
 
 ## The golden rule
 Long conversation → `save` → `/clear` → `RESUME <NAME>`.
+In the middle of something? Finish the step → `save` → `/compact`, once. The next time, start fresh.

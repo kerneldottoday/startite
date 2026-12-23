@@ -81,7 +81,7 @@ export const CARDS: readonly Card[] = [
   {
     id: "context",
     title: "The context: Claude's desk",
-    body: "Everything in the current conversation sits on Claude's desk. When the desk gets full, answers get slower and less sharp. Your status bar shows how full it is. Near 100%: save, type /clear, then RESUME. Fresh desk, same project.",
+    body: "Everything in the current conversation sits on Claude's desk. When the desk gets full, answers get slower and less sharp. Your status bar shows how full it is. \"save\" near 100%: type save, /clear, then RESUME. Fresh desk, same project. If you keep going, \"compact\" fills up too: at 100%, Claude is about to sum up the chat by itself, and details get lost. The bar tells you what to type.",
   },
   {
     id: "limits",

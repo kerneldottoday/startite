@@ -78,7 +78,7 @@ export const ES_PAGE: PageText = {
         ],
         context: [
           "El contexto: la mesa de Claude",
-          "Toda la conversación actual está sobre la mesa de Claude. Cuando la mesa se llena, las respuestas son más lentas y menos precisas. Tu barra de estado muestra lo llena que está. Cerca del 100 %: save, teclea /clear y luego RESUME. Mesa limpia, mismo proyecto.",
+          "Toda la conversación actual está sobre la mesa de Claude. Cuando la mesa se llena, las respuestas son más lentas y menos precisas. Tu barra de estado muestra lo llena que está. «save» cerca del 100 %: teclea save, /clear y luego RESUME. Mesa limpia, mismo proyecto. Si sigues, «compact» también se llena: al 100 %, Claude está a punto de resumir la conversación por su cuenta, y se pierden detalles. La barra te dice qué teclear.",
         ],
         limits: [
           "Créditos y límites",
